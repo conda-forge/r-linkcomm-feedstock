@@ -3,7 +3,7 @@
 
 package:
   name: r-linkcomm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 36f1557c65d862fc87635eedfad77f18a5deb66da00895e50e2d5eac0f23b597
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
